@@ -1,3 +1,5 @@
+English | [中文](README.zh.md)
+
 # Prompt booster
 
 A DeepSeek Harness plugin that enhances **every** user input before it reaches
@@ -19,8 +21,12 @@ Install directly from the GitHub repository in one of two ways:
 - ask a DSH agent to run
   `plugin_manager install_bundle https://github.com/seekertian/dsh-prompt-booster`.
 
-You can also submit the repository to the dsh-market community registry so it
-appears in the Plugin Manager's catalog.
+To browse and install it from the Plugin Manager's Discover catalog, enable the
+experimental "Custom plugin indexes" bundle, then add this index source:
+
+```text
+https://seekertian.github.io/dsh-prompt-booster/index.json
+```
 
 A local checkout installs with its absolute path:
 

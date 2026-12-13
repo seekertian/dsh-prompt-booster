@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Prompt booster",
+    "description": "Enhances every user input before it reaches the model: parses intent, fills in missing context, and offers three refined versions for you to choose before execution. Enabled by default; turn it off in Settings."
+  }
+}

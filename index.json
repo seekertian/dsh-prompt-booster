@@ -19,6 +19,16 @@
       "repository": { "url": "https://github.com/seekertian/dsh-prompt-booster" },
       "versions": [
         {
+          "version": "0.2.1",
+          "publishTimestamp": 1797238152,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/seekertian/dsh-prompt-booster",
+            "commit": "838b96bd38a51ccd52812b7548382830b1e9efb6"
+          },
+          "engines": { "dsh": "^0.3.0-rc.1" }
+        },
+        {
           "version": "0.2.0",
           "publishTimestamp": 1797153154,
           "source": {

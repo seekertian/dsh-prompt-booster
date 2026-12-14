@@ -1,6 +1,6 @@
 {
   "name": "dsh-prompt-booster",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Enhances user prompts before they reach the model: parses intent, enriches missing context, and offers three refined versions for you to choose before execution.",
   "private": true,
   "type": "module",
